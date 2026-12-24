@@ -1,0 +1,14 @@
+{
+  "class_indices": {
+    "Bacterial Spot": 0,
+    "Early Blight": 1,
+    "Healthy": 2,
+    "Late Blight": 3,
+    "Leaf Mold": 4,
+    "Septoria Leaf Spot": 5,
+    "Spider Mites Two-spotted Spider Mite": 6,
+    "Target Spot": 7,
+    "Tomato Mosaic Virus": 8,
+    "Tomato Yellow Leaf Curl Virus": 9
+  }
+}
